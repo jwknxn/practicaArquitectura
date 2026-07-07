@@ -17,5 +17,8 @@ public class Main {
         d.setPais(p);
         System.out.print(d.toString());
         
+        
+        //objeto direccion
+        
     }
 }
