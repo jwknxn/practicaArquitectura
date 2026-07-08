@@ -54,7 +54,7 @@ public class Direccion extends Pais{
 
     @Override
     public String toString() {
-        return "Direccion{" + "calle=" + calle + "\n ciudad=" + ciudad + "\n codPostal=" + codPostal + "\n pais=" + pais + '}';
+        return  "\nCalle :" + calle + "\nCiudad :" + ciudad + "\nCodPostal :" + codPostal + pais;
     }
 
    

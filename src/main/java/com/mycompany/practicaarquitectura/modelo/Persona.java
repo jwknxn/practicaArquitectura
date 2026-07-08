@@ -4,13 +4,13 @@ package com.mycompany.practicaarquitectura.modelo;
 public class Persona implements Humano{
     private String nombre;
     private String apellido;
-    private int cedula;
+    private String cedula;
     private Direccion direccion;
 
     public Persona() {
     }
 
-    public Persona(String nombre, String apellido, int cedula, Direccion direccion) {
+    public Persona(String nombre, String apellido, String cedula, Direccion direccion) {
         this.nombre = nombre;
         this.apellido = apellido;
         this.cedula = cedula;
@@ -33,11 +33,12 @@ public class Persona implements Humano{
         this.apellido = apellido;
     }
 
-    public int getCedula() {
+    public String getCedula() {
         return cedula;
     }
 
-    public void setCedula(int cedula) {
+    public void setCedula(String cedula)throws CedException {
+        Validacion.validar(cedula);
         this.cedula = cedula;
     }
 

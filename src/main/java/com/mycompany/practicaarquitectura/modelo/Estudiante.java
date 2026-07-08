@@ -11,7 +11,7 @@ public class Estudiante extends Persona{
         this.idEstudiante = idEstudiante;
     }
 
-    public Estudiante(int idEstudiante, String nombre, String apellido, int cedula, Direccion direccion) {
+    public Estudiante(int idEstudiante, String nombre, String apellido, String cedula, Direccion direccion) {
         super(nombre, apellido, cedula, direccion);
         this.idEstudiante = idEstudiante;
     }
@@ -26,7 +26,8 @@ public class Estudiante extends Persona{
 
     @Override
     public String toString() {
-        return "Esrudiante{" + "idEstudiante=" + idEstudiante + '}';
+        return "--Estudiante--" + "\nNombre :" + getNombre()+
+                "\nApellido : "+getApellido()+"\nCedula : "+getCedula()+getDireccion();
     }
 
     @Override

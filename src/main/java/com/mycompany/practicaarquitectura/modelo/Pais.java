@@ -31,7 +31,7 @@ public class Pais {
 
     @Override
     public String toString() {
-        return "---Pais---" + "\nnombre: " + nombre + "\n capital: " + capital;
+        return "\nPais : " + nombre + "\nCapital : " + capital;
     }
    
    
