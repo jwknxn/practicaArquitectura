@@ -11,9 +11,6 @@ public class Main {
         p.setNombre("Ecuador");
         p.setCapital("Quito");
         
-        //objeto de direccion
-      
-        
         //objeto estudiante
         Estudiante e=new Estudiante();
         e.setNombre(JOptionPane.showInputDialog("ingrese su nombre : "));
@@ -29,6 +26,7 @@ public class Main {
                 JOptionPane.showMessageDialog(null, ex.getMessage(), "Cédula inválida", JOptionPane.ERROR_MESSAGE);
             }
         }
+        
         
         //objeto direccion
         Direccion dir = new Direccion();

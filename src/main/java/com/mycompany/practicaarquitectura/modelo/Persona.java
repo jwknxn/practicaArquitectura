@@ -60,4 +60,5 @@ public class Persona implements Humano{
     public void identificacion() {
         System.out.println("Clase Persona");
     }
+    
 }
