@@ -13,12 +13,12 @@ public class Main {
         
         //objeto estudiante
         Estudiante e=new Estudiante();
-        e.setNombre(JOptionPane.showInputDialog("ingrese su nombre : "));
-        e.setApellido(JOptionPane.showInputDialog("ingrese su apellido : "));
+        e.setNombre(JOptionPane.showInputDialog("Ingrese su nombre : "));
+        e.setApellido(JOptionPane.showInputDialog("Ingrese su apellido : "));
         //pedir cedula hasta q sea correcta
         boolean cedulaValida = false;
         while (!cedulaValida) {
-            String cedula = JOptionPane.showInputDialog("ingrese su cedula : ");
+            String cedula = JOptionPane.showInputDialog("Ingrese su cedula : ");
             try {
                 e.setCedula(cedula);
                 cedulaValida = true;
@@ -30,9 +30,9 @@ public class Main {
         
         //objeto direccion
         Direccion dir = new Direccion();
-        dir.setCalle(JOptionPane.showInputDialog("ingrese su calle : "));
-        dir.setCiudad(JOptionPane.showInputDialog("ingrese su ciudad : "));
-        dir.setCodPostal(Integer.parseInt(JOptionPane.showInputDialog("ingrese su codigo postal : ")));
+        dir.setCalle(JOptionPane.showInputDialog("Ingrese su calle : "));
+        dir.setCiudad(JOptionPane.showInputDialog("Ingrese su ciudad : "));
+        dir.setCodPostal(Integer.parseInt(JOptionPane.showInputDialog("Ingrese su codigo postal : ")));
         dir.setPais(p);
         e.setDireccion(dir);
         System.out.println(e.toString());

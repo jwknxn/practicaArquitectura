@@ -26,7 +26,7 @@ public class Estudiante extends Persona{
 
     @Override
     public String toString() {
-        return "--Estudiante--" + "\nNombre :" + getNombre()+
+        return "----Estudiante----" + "\nNombre :" + getNombre()+
                 "\nApellido : "+getApellido()+"\nCedula : "+getCedula()+getDireccion();
     }
 
